@@ -2,6 +2,8 @@
 
 الموقع الحالي: https://maher11226677-hash.github.io/sharara/
 
+**النطاق المختار: `shararagame.com`** (لم يُحجز بعد).
+
 ## 1) احجز النطاق
 من أي مسجّل (Cloudflare Registrar أو Namecheap أو Porkbun). لا تحتاج استضافة — النطاق وحده يكفي.
 
